@@ -18,7 +18,7 @@ export default function ThemeToggle() {
       variant="outline" 
       size="icon" 
       aria-label="Toggle theme" 
-      className="theme-toggle-button"
+      className="theme-toggle-button hover:text-foreground"
       onClick={() => setTheme(isDark ? "light" : "dark")}
     >
       {isDark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
